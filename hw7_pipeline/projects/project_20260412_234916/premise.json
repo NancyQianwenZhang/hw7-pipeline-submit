@@ -1,0 +1,9 @@
+{
+  "title": "Lecture 17: AI Screenplays",
+  "summary": "This session surveys how generative models assist screenplay drafting, revision, and story development while emphasizing creative judgment and ethics.",
+  "learning_objectives": [
+    "Describe common AI-assisted writing workflows in film and TV.",
+    "Compare strengths and limits of LLMs for dialogue vs structure.",
+    "Apply a simple human-in-the-loop revision checklist."
+  ]
+}

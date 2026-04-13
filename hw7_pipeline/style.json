@@ -1,0 +1,12 @@
+{
+  "title": "Lecture 17: AI Screenplays",
+  "tone": "clear, enthusiastic, seminar-style",
+  "visual_style": "minimal dark slides with accent highlights and readable sans-serif titles",
+  "slide_aspect": "16:9",
+  "color_palette": [
+    "#0f0f23",
+    "#1e3a5f",
+    "#e94560",
+    "#eaeaea"
+  ]
+}

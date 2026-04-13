@@ -1,0 +1,33 @@
+{
+  "acts": [
+    {
+      "name": "Framing",
+      "slide_start": 1,
+      "slide_end": 2,
+      "beats": [
+        "Hook",
+        "Roadmap"
+      ]
+    },
+    {
+      "name": "Core ideas",
+      "slide_start": 3,
+      "slide_end": 4,
+      "beats": [
+        "Concepts",
+        "Examples",
+        "Discussion"
+      ]
+    },
+    {
+      "name": "Wrap-up",
+      "slide_start": 5,
+      "slide_end": 6,
+      "beats": [
+        "Recap",
+        "Next steps"
+      ]
+    }
+  ],
+  "total_slides": 6
+}
